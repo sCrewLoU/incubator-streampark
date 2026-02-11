@@ -43,7 +43,7 @@
 
         <commons-compress.version>1.21</commons-compress.version>
         <javax-mail.version>1.4.7</javax-mail.version>
-        <shiro.version>1.10.0</shiro.version>
+        <shiro.version>2.1.0</shiro.version>
         <jsch.version>0.2.11</jsch.version>
 
         <!-- Pac4j 4.x for jdk 8 -->
